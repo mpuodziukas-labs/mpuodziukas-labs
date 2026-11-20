@@ -1,7 +1,7 @@
 # mpuodziukas-labs
 
-Applied AI for the load-bearing layer: evaluation gates, AI security, agent tracing,
-and COBOL fixed-point correctness.
+Applied AI for the load-bearing layer: evaluation gates, AI security, AI governance controls,
+and SQL over evaluation data.
 
 Every repo is clone-and-run. Claims are reproducible or unmade.
 
