@@ -7,12 +7,14 @@ Every repo is clone-and-run. Claims are reproducible or unmade.
 
 ## Selected work
 
+<!-- selected-work:start -->
 | Repo | What | Run |
 |------|------|-----|
-| [rag-groundedness-gate](https://github.com/mpuodziukas-labs/rag-groundedness-gate) | Blocks a RAG answer whose numbers or claims are not in the source, on a CPU with no API key | `python -m pytest tests/ -q` |
-| [agent-trace-receipts](https://github.com/mpuodziukas-labs/agent-trace-receipts) | Tamper-evident trace of every agent step: what it read, called, got back, and how long it took | `python3 -m pytest -v` |
-| [llm-adversarial-gate](https://github.com/mpuodziukas-labs/llm-adversarial-gate) | LLM adversarial-validation gate over OWASP LLM Top 10 classes, with an eval corpus | `python3 -m pytest -q` |
-| [cobol-pic-probe](https://github.com/mpuodziukas-labs/cobol-pic-probe) | COBOL PIC fixed-point truncation failure class, with a deterministic replay harness | `python3 -m pytest -q` |
+| [llm-adversarial-gate](https://github.com/mpuodziukas-labs/llm-adversarial-gate) | Reproducible LLM adversarial-validation gate (OWASP LLM Top 10) + eval corpus + CI | `python3 evaluate.py` |
+| [judge-calibration](https://github.com/mpuodziukas-labs/judge-calibration) | Measures how far a pairwise LLM judge agrees with human labels and gates on floors | `bash scripts/verify.sh` |
+| [ai-grc-gatekeeper](https://github.com/mpuodziukas-labs/ai-grc-gatekeeper) | Agent actions checked against written policy before they run, with a tamper-evident decision log | `bash check.sh` |
+| [eval-warehouse-sql](https://github.com/mpuodziukas-labs/eval-warehouse-sql) | SQL over an eval-results warehouse: window functions and CTEs, with tests | `python3 evaluate.py` |
+<!-- selected-work:end -->
 
 ## Public surface check
 
