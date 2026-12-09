@@ -57,3 +57,11 @@ soc2-controls-as-code	KEEP_PUBLIC	yes
 sop-agent-eval-harness	KEEP_PUBLIC	yes
 supply-chain-lockdown	KEEP_PUBLIC	yes
 taint-flow-guard	KEEP_PUBLIC	yes
+data-contracts-gate	KEEP_PUBLIC	yes
+detection-as-code	KEEP_PUBLIC	yes
+hybrid-rag-eval-gate	KEEP_PUBLIC	yes
+mcp-policy-guard	KEEP_PUBLIC	yes
+policy-as-code-gate	KEEP_PUBLIC	yes
+restore-drill-gate	KEEP_PUBLIC	yes
+spec-subagent-harness	KEEP_PUBLIC	yes
+usage-metering-recon	KEEP_PUBLIC	yes
