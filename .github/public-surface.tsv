@@ -18,6 +18,8 @@ cobol-pic-probe	KEEP_PUBLIC	yes
 context-harness	KEEP_PUBLIC	yes
 context-injection-firewall	KEEP_PUBLIC	yes
 control-evidence-collector	KEEP_PUBLIC	yes
+data-contracts-gate	KEEP_PUBLIC	yes
+detection-as-code	KEEP_PUBLIC	yes
 eval-validity	KEEP_PUBLIC	yes
 eval-warehouse-sql	KEEP_PUBLIC	yes
 fde-engagement-kit	KEEP_PUBLIC	yes
@@ -28,6 +30,7 @@ gpu-scheduler-sim	KEEP_PUBLIC	yes
 grc-autofill	KEEP_PUBLIC	yes
 guard-blind-evals	KEEP_PUBLIC	yes
 guard-fuzz-montecarlo	KEEP_PUBLIC	yes
+hybrid-rag-eval-gate	KEEP_PUBLIC	yes
 inventory-policy-lab	KEEP_PUBLIC	yes
 judge-calibration	KEEP_PUBLIC	yes
 k8s-deploy-gate	KEEP_PUBLIC	yes
@@ -37,9 +40,11 @@ llm-output-handling-gate	KEEP_PUBLIC	yes
 llm-poison-leak-gate	KEEP_PUBLIC	yes
 llmops-release-monitor	KEEP_PUBLIC	yes
 mcp-manifest-scan	KEEP_PUBLIC	yes
+mcp-policy-guard	KEEP_PUBLIC	yes
 mcp-server-review-packet	KEEP_PUBLIC	yes
 model-card-validation	KEEP_PUBLIC	yes
 mpuodziukas-labs	KEEP_PUBLIC	no
+policy-as-code-gate	KEEP_PUBLIC	yes
 pre-action-authorization	KEEP_PUBLIC	yes
 prompt-regression-suite	KEEP_PUBLIC	yes
 rag-grounded-gate	ARCHIVE	yes
@@ -47,6 +52,7 @@ rag-groundedness-gate	KEEP_PUBLIC	yes
 rag-tenant-boundary	KEEP_PUBLIC	yes
 receipts-to-oscal	KEEP_PUBLIC	yes
 replay-hash-tests	KEEP_PUBLIC	yes
+restore-drill-gate	KEEP_PUBLIC	yes
 retail-metrics-acceptance	KEEP_PUBLIC	yes
 retrieval-recall-gate	KEEP_PUBLIC	yes
 ring-reliability-montecarlo	KEEP_PUBLIC	yes
@@ -55,5 +61,7 @@ sensitivity-egress-router	KEEP_PUBLIC	yes
 slo-burn-alert	KEEP_PUBLIC	yes
 soc2-controls-as-code	KEEP_PUBLIC	yes
 sop-agent-eval-harness	KEEP_PUBLIC	yes
+spec-subagent-harness	KEEP_PUBLIC	yes
 supply-chain-lockdown	KEEP_PUBLIC	yes
 taint-flow-guard	KEEP_PUBLIC	yes
+usage-metering-recon	KEEP_PUBLIC	yes
