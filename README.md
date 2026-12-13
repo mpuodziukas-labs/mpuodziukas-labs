@@ -3,7 +3,8 @@
 Applied AI for the load-bearing layer: evaluation gates, AI security, AI governance controls,
 and SQL over evaluation data.
 
-Every repo is clone-and-run. Claims are reproducible or unmade.
+Every repo is clone-and-run. Each README names its own Python floor and dependencies; this page
+adds none.
 
 ## Selected work
 
@@ -16,6 +17,20 @@ Every repo is clone-and-run. Claims are reproducible or unmade.
 | [eval-warehouse-sql](https://github.com/mpuodziukas-labs/eval-warehouse-sql) | SQL over an eval-results warehouse: window functions and CTEs, with tests | `python3 evaluate.py` |
 <!-- selected-work:end -->
 
+## Quick start
+
+Clone a repo and run the command in its Run column from the repo root. The run commands for
+`llm-adversarial-gate`, `judge-calibration` and `eval-warehouse-sql` use Python 3 and its standard
+library only. `ai-grc-gatekeeper` needs `python3` (3.9 or newer) and `bash`. Test and mutation
+steps may need pytest, which each repo's README pins with hashes. Check this repo's own test:
+
+```
+python3 -m pip install pytest==8.3.3
+python3 -m pytest -q
+```
+
+Last run on 2026-12-13 with Python 3.11.15: `1 passed in 0.06s`.
+
 ## Public surface check
 
 `.github/workflows/public-surface.yml` runs daily against the public GitHub API. It fails when a
@@ -25,8 +40,9 @@ other than the owner's, or when a listed repo's latest CI run on its default bra
 
 ## Honesty Statement
 
-The repos above use synthetic data. None of them carries client, employer, or production data, and
-no number in them comes from a paid engagement.
+The repos above use synthetic data. None of them carries client, employer, or production data. That
+is a statement about where the data came from, not a measurement you can rerun; each repo's README
+carries the numbers that can be rerun.
 
 ## Limitations
 
