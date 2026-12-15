@@ -1,6 +1,6 @@
 # mpuodziukas-labs
 
-Applied AI for the load-bearing layer: evaluation gates, AI security, AI governance controls,
+Shows: applied AI for the load-bearing layer: evaluation gates, AI security, AI governance controls,
 and SQL over evaluation data.
 
 Every repo is clone-and-run. Each README names its own Python floor and dependencies; this page
