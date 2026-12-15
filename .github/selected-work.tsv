@@ -1,0 +1,4 @@
+llm-adversarial-gate	Reproducible LLM adversarial-validation gate (OWASP LLM Top 10) + eval corpus + CI	python3 evaluate.py
+judge-calibration	Measures how far a pairwise LLM judge agrees with human labels and gates on floors	bash scripts/verify.sh
+ai-grc-gatekeeper	Agent actions checked against written policy before they run, with a tamper-evident decision log	bash check.sh
+eval-warehouse-sql	SQL over an eval-results warehouse: window functions and CTEs, with tests	python3 evaluate.py
