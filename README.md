@@ -3,6 +3,28 @@
 Shows: applied AI for the load-bearing layer: evaluation gates, AI security, AI governance controls,
 and SQL over evaluation data.
 
+<!-- if-then:begin sha=ae120c54 -->
+Holds the public repo list to a keep table and flags any repo, email or CI run drift.
+
+| if | then | expect |
+|---|---|---|
+| you want to see the check turn RED on eight planted bad states while the control stays GREEN; no exit 1 demo exists, so this is the selftest with exit 0 | run `python3 .github/public-surface.py --selftest` | exit 0, last lines below |
+
+```text
+PASS ARCHIVE row still live RED
+PASS no CI run RED
+PASS own failing run never counts GREEN
+PASS own green run cannot mask a red CI RED
+public-surface selftest 9/9
+```
+
+| caught | limit |
+|---|---|
+| control stays GREEN; non-owner email RED; failing main RED; repo off the keep table RED; listed repo gone private RED; ARCHIVE row still live RED; no CI run RED; own failing run RED; own green run masking a red CI RED; selftest 9/9 | Reads only what the public API returns; cannot see private repos or CI runs older than the latest 20 on a branch. |
+
+Exit 0 means these checks passed on this repo's own cases. It does not grade any other result.
+<!-- if-then:end -->
+
 Every repo is clone-and-run. Each README names its own Python floor and dependencies; this page
 adds none.
 
